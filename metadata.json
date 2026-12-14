@@ -1,0 +1,6 @@
+{
+  "name": "Tectona",
+  "description": "Mathematical planetary tectonics simulator and multi-scale sub-kilometer worldbuilding globe editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
